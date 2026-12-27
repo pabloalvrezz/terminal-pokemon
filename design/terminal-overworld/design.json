@@ -1,0 +1,14 @@
+{
+  "title": "Terminal overworld",
+  "brief": "A keyboard-driven Pokémon mini-adventure in a terminal, with exploration and battle as alternate states.",
+  "feature": "odd/tasks/terminal-overworld.md",
+  "artboards": [
+    {
+      "file": "01-overworld.html",
+      "title": "Village, route and encounter",
+      "tradeoff": "Two static states make the game loop clear; the reference does not simulate play.",
+      "width": 1100,
+      "height": 1100
+    }
+  ]
+}

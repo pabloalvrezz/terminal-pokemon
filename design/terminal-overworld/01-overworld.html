@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terminal overworld — referencia</title>
+<style>
+:root { color-scheme: dark; background: #101a20; color: #e6eee7; font: 14px/1.35 ui-monospace, monospace; }
+body { margin: 0; padding: 2rem; }
+main { max-width: 80ch; margin: auto; }
+h1, h2, p { font: inherit; margin: 0 0 0.6em; }
+h1 { color: #a9ddc0; font-weight: bold; }
+h2 { color: #a9ddc0; margin-top: 1.5em; }
+p { color: #bacbc3; }
+.screen { overflow-x: auto; background: #17272b; padding: 1ch; }
+pre { margin: 0; width: 78ch; line-height: 1.35; }
+.wall { color: #aebfb4; } .grass { color: #8bd19f; } .player, .selected { color: #ffdc8a; font-weight: bold; } .muted { color: #bacbc3; } .enemy { color: #efb4a1; }
+</style>
+</head>
+<body><main>
+<h1>Miniaventura · referencia de terminal</h1>
+<p>Dos estados alternativos de una pantalla objetivo de 80 × 24 celdas; no es una aplicación interactiva.</p>
+<h2>Exploración</h2>
+<div class="screen" role="img" aria-label="Pueblo y ruta contigua; jugador @ en el camino, hierba alta a la derecha."><pre> Pueblo Sauce                                            Bolsas: 3 pokébolas
+<span class="wall"> ────────────────────────────────────────────────────────────────────────────</span>
+<span class="wall">  #######       #######                        #                            #</span>
+<span class="wall">  # CASA#       # CURA#                        #</span>  Ruta 1                    <span class="wall">#</span>
+<span class="wall">  ###.###       ###.###                        #</span>                            <span class="wall">#</span>
+      .             .                          <span class="wall">#</span>   <span class="grass">" " " " " " " " "</span>        <span class="wall">#</span>
+      .             .                          <span class="wall">#</span>   <span class="grass">" " " " " " " " "</span>        <span class="wall">#</span>
+  .........     .........                      <span class="wall">#</span>   <span class="grass">" " " " " " " " "</span>        <span class="wall">#</span>
+  .       .     .       .                      <span class="wall">#</span>                            <span class="wall">#</span>
+  .       .........<span class="player">@</span>.....................................................   <span class="wall">#</span>
+  .             .                              <span class="wall">#</span>            .               <span class="wall">#</span>
+  .             .                              <span class="wall">#</span>            .  <span class="grass">" " " " "</span>    <span class="wall">#</span>
+  .......   .....                              <span class="wall">#</span>            .  <span class="grass">" " " " "</span>    <span class="wall">#</span>
+        .   .                                  <span class="wall">#</span>            .               <span class="wall">#</span>
+<span class="wall">  ######.###.###################################</span>            <span class="wall">#################</span>
+
+ <span class="player">@ Jugador</span>   <span class="grass">" Hierba alta</span>   . Camino   # Muro
+ Pikachu  PS 3/3
+ <span class="selected">Acción: explorar</span>   Último resultado: estás en Pueblo Sauce.
+<span class="wall"> ────────────────────────────────────────────────────────────────────────────</span>
+ Flechas mover  ·  Enter interactuar  ·  E equipo  ·  Esc salir</pre></div>
+<h2>Combate</h2>
+<div class="screen" role="img" aria-label="Combate contra Pidgey salvaje; atacar está seleccionado y queda visible el último resultado."><pre> Ruta 1 · encuentro salvaje                             Bolsas: 3 pokébolas
+<span class="wall"> ────────────────────────────────────────────────────────────────────────────</span>
+
+ <span class="enemy">Pidgey salvaje</span>   PS 2/2
+
+
+
+
+
+
+
+
+
+
+ Pikachu          PS 3/3
+
+ <span class="selected">▶ Atacar</span>       Lanzar bola       Huir
+
+ Último resultado: ¡un Pidgey salvaje apareció!
+<span class="wall"> ────────────────────────────────────────────────────────────────────────────</span>
+ Flechas elegir  ·  Enter confirmar  ·  E equipo  ·  Esc salir</pre></div>
+</main></body>
+</html>

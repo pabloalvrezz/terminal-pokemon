@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "chosen": "01-overworld.html",
+  "handoffs": {
+    "01-overworld.html": {
+      "status": "in_progress",
+      "queued": false,
+      "sentAt": "2026-12-27T15:51:18.908Z",
+      "startedAt": "2026-12-27T15:51:24.052Z",
+      "implementedAt": null,
+      "feature": "odd/tasks/terminal-overworld.md"
+    }
+  }
+}
