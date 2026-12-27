@@ -37,7 +37,8 @@ cargo test --offline
 - `src/ui.rs`: terminal, entrada y renderizado.
 - `tests/`: pruebas del proyecto.
 - [Guion de Valdalia](docs/guion-valdalia.md): historia completa propuesta.
-- [Hoja de ruta](docs/roadmap.md): borradores de issues, dependencias y criterios de aceptación; aún no son issues publicados.
+- [Hoja de ruta](docs/roadmap.md): trabajo pendiente, dependencias y criterios de aceptación.
+- [Issues de GitHub](https://github.com/pabloalvrezz/terminal-pokemon/issues): seguimiento del trabajo pendiente.
 
 ## Arte y derechos
 
